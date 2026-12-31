@@ -43,7 +43,7 @@
 <section id="s3"><div class="pin"><div class="t">
   <h2>Seven projects</h2>
   <p>Each one starts with a question and ends with a finding. Pick one, or keep scrolling.</p>
-  <ol class="idx"><li><a href="#s4" style="--c:#40e0a8"><b>Superstore</b><span>Big discounts cause losses</span></a></li><li><a href="#s9" style="--c:#389eff"><b>Supply chain</b><span>Orders leave too late</span></a></li><li><a href="#s10" style="--c:#a88fff"><b>Kickstarter</b><span>Smaller goals win</span></a></li><li><a href="#s11" style="--c:#b8eb33"><b>Olist</b><span>Late parcels get one star</span></a></li><li><a href="#s12" style="--c:#ff3d47"><b>Zomato</b><span>1 in 5 ratings is not real</span></a></li><li><a href="#s13" style="--c:#ebf2ff"><b>Adidas</b><span>April is the biggest month</span></a></li><li><a href="#s14" style="--c:#ffc73d"><b>Superstore report</b><span>Sales, profit and quantity</span></a></li></ol>
+  <ol class="idx"><li><a href="#s4" style="--c:#40e0a8"><b>Superstore</b><span>Big discounts cause losses</span></a></li><li><a href="#s9" style="--c:#389eff"><b>Supply chain</b><span>Orders leave too late</span></a></li><li><a href="#s10" style="--c:#a88fff"><b>Kickstarter</b><span>Smaller goals win</span></a></li><li><a href="#s11" style="--c:#b8eb33"><b>Olist</b><span>Late parcels get one star</span></a></li><li><a href="#s12" style="--c:#ff3d47"><b>Zomato</b><span>1 in 5 ratings is not real</span></a></li><li><a href="#s13" style="--c:#ebf2ff"><b>Adidas</b><span>New states made the growth</span></a></li><li><a href="#s14" style="--c:#ffc73d"><b>Superstore report</b><span>Sales, profit and quantity</span></a></li></ol>
 </div></div></section>
 <section id="s4"><div class="pin"><div class="t">
   <p class="lab"><b>Project 1: Superstore</b>Step 1 of 5, where do sales come from?</p>
@@ -77,7 +77,7 @@
   <div class="cap"><label for="cap">Highest discount allowed <output id="capv">20%</output></label><input id="cap" type="range" min="0" max="9" step="1" value="3">
   <p class="big" id="left">$428,282</p><p id="say" aria-live="polite">profit from the order lines that stay, against $292,273 from all of them.</p></div>
   <p class="fine">Some of those sales may not have happened without the discount, so I would test the cap in one region first.</p>
-  <p class="row"><button class="btn" type="button" data-shot="superstore">See dashboard</button><a class="btn line" href="https://github.com/adityavaidya-data/superstore-sales-tableau" target="_blank" rel="noopener">GitHub</a></p>
+  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/superstore-sales-profit-report-powerbi/" target="_blank" rel="noopener">Open project</a><button class="btn line" type="button" data-shot="superstore">Tableau</button><a class="btn line" href="https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi" target="_blank" rel="noopener">GitHub</a></p>
 </div></div></section>
 <section id="s9" class="two"><div class="pin"><div class="t">
   <p class="lab"><b>Project 2: Supply chain</b>SQL, Power BI, Tableau, Excel</p>
@@ -107,17 +107,18 @@
   <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">All ratings</button><button type="button" data-go="1" aria-pressed="false">Without the empty ones</button></div>
   <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/zomato-restaurant-analytics/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://public.tableau.com/views/Zomato_dashboard1/Zomatodashboard" target="_blank" rel="noopener">Tableau</a><a class="btn line" href="https://github.com/adityavaidya-data/zomato-restaurant-analytics" target="_blank" rel="noopener">GitHub</a></p>
 </div></div></section>
-<section id="s13"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 6: Adidas</b>Power BI, DAX, Power Query</p>
-  <h2>Adidas sales, as a lotus</h2>
-  <p>Twelve petals for twelve months. A bigger petal is a bigger month, and April is the biggest, with 24.6M of the 182M in total sales.</p>
-  <p class="row"><button class="btn" type="button" data-shot="adidas">See dashboard</button><a class="btn line" href="https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi" target="_blank" rel="noopener">GitHub</a></p>
+<section id="s13" class="two"><div class="pin"><div class="t">
+  <p class="lab"><b>Project 6: Adidas</b>SQL, Power BI, DAX</p>
+  <h2>Adidas sales grew 4x because the map grew</h2>
+  <div class="sw"><div class="va"><p>Twelve petals for twelve months of US sales, over 2020 and 2021. July is the biggest, with $95M of the $900M sold.</p></div><div class="vb"><p>Sales went from $182M to $718M. But <b>$584M</b> came from 41 new states. The first nine sold less than the year before.</p><p>My advice: track old and new states apart.</p></div></div>
+  <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">By month</button><button type="button" data-go="1" aria-pressed="false">Where it grew</button></div>
+  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/adidas-sales-analysis-powerbi/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi" target="_blank" rel="noopener">GitHub</a></p>
 </div></div></section>
 <section id="s14"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 7: Superstore report</b>Power BI, DAX</p>
+  <p class="lab"><b>Project 7: Superstore report</b>Power BI</p>
   <h2>Three pages, one for each question</h2>
   <p>The same store as Project 1, built as a Power BI report. One page for sales, one for profit and one for quantity, with maps and filters.</p>
-  <p class="row"><a class="btn" href="https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi" target="_blank" rel="noopener">GitHub</a></p>
+  <p class="row"><a class="btn" href="https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi#the-power-bi-report" target="_blank" rel="noopener">See it on GitHub</a></p>
 </div></div></section>
 <section id="s15"><div class="pin end"><div class="t">
   <h2>Let's work together</h2>
