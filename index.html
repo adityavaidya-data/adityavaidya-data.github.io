@@ -2,131 +2,348 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aditya Vaidya | Data Analyst</title>
-<meta name="description" content="Aditya Vaidya, data analyst in Pune. SQL, Excel, Power BI and Tableau. Seven projects, experience, skills and contact.">
-<meta name="theme-color" content="#04100d">
-<meta property="og:title" content="Aditya Vaidya | Data Analyst">
-<meta property="og:description" content="Data analyst in Pune. SQL, Excel, Power BI, Tableau.">
-<meta property="og:image" content="https://adityavaidya-data.github.io/og.jpg">
-<meta property="og:url" content="https://adityavaidya-data.github.io/">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:,">
-<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Vaidya | Data Analyst Portfolio</title>
+<meta name="description" content="Aditya Gangadhar Vaidya - Data Analyst in Pune skilled in SQL, Power BI, Tableau, Advanced Excel and Python. Projects, dashboards and resume.">
+<meta name="keywords" content="Data Analyst, SQL, Power BI, Tableau, Excel, Python, Pune, Portfolio, Aditya Vaidya">
+<meta property="og:title" content="Aditya Vaidya | Data Analyst Portfolio">
+<meta property="og:description" content="SQL, Power BI, Tableau, Excel and Python projects by Aditya Vaidya, Data Analyst based in Pune.">
+<meta property="og:image" content="https://adityavaidya-data.github.io/profile.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f8fb; --card:#ffffff; --ink:#0f172a; --muted:#5b6475; --line:#e5e8ef;
+    --brand:#1d4ed8; --brand-soft:#e8efff; --accent:#f2b705; --dark:#0b1730;
+    --radius:14px; --shadow:0 6px 24px rgba(15,23,42,.07);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+  a{color:var(--brand);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-weight:800;color:var(--ink);font-size:18px;letter-spacing:-.3px}
+  .logo span{color:var(--brand)}
+  .links{display:flex;gap:22px;align-items:center}
+  .links a{color:var(--muted);font-weight:500;font-size:15px}
+  .links a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1.5px solid var(--brand);transition:.15s}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:#1740b8}
+  .btn-ghost{color:var(--brand);background:#fff}
+  .btn-ghost:hover{background:var(--brand-soft)}
+  .links .btn{padding:8px 16px;color:#fff}
+  .menu{display:none;background:none;border:0;font-size:24px;cursor:pointer;color:var(--ink)}
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,#0b1730 0%,#13295c 60%,#1d4ed8 130%);color:#fff;padding:78px 0 84px}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr .8fr;gap:48px;align-items:center}
+  .tag{display:inline-block;background:rgba(242,183,5,.15);color:var(--accent);border:1px solid rgba(242,183,5,.4);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:18px}
+  .hero h1{font-size:46px;line-height:1.1;letter-spacing:-1px;font-weight:800;margin-bottom:12px}
+  .hero h2{font-size:21px;font-weight:500;color:#c7d4f5;margin-bottom:18px}
+  .hero p{color:#dbe4fb;max-width:560px;margin-bottom:28px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .hero .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .photo{justify-self:center;position:relative}
+  .photo img{width:270px;height:270px;border-radius:50%;object-fit:cover;border:6px solid rgba(255,255,255,.15);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-40px;position:relative;z-index:2}
+  .stat{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;text-align:center;border:1px solid var(--line)}
+  .stat b{display:block;font-size:28px;color:var(--brand);font-weight:800;letter-spacing:-.5px}
+  .stat span{color:var(--muted);font-size:14px}
+
+  /* sections */
+  section{padding:72px 0 10px}
+  .eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}
+  .title{font-size:32px;font-weight:800;letter-spacing:-.6px;margin-bottom:28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .about{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+  .about .card{padding:28px}
+  .about p+p{margin-top:12px}
+  .facts li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .facts li:last-child{border:0}
+  .facts span{color:var(--muted)}
+
+  .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .skill{padding:22px}
+  .skill h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+  .ico{width:34px;height:34px;border-radius:9px;background:var(--brand-soft);display:grid;place-items:center;font-size:17px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#f1f4f9;border:1px solid var(--line);color:#334155;padding:4px 11px;border-radius:999px;font-size:13.5px;font-weight:500}
+
+  .exp{padding:28px;display:grid;grid-template-columns:200px 1fr;gap:24px}
+  .exp .when{color:var(--muted);font-size:14px}
+  .exp .when b{display:block;color:var(--ink);font-size:16px}
+  .exp h3{font-size:20px}
+  .exp .org{color:var(--brand);font-weight:600;margin-bottom:10px}
+  ul.ticks{list-style:none}
+  ul.ticks li{position:relative;padding-left:24px;margin:7px 0}
+  ul.ticks li:before{content:"";position:absolute;left:4px;top:10px;width:8px;height:8px;border-radius:2px;background:var(--brand)}
+
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .proj{overflow:hidden;display:flex;flex-direction:column}
+  .shot{aspect-ratio:16/10;background:linear-gradient(135deg,#e8efff,#f5f7fb);display:grid;place-items:center;color:#7a86a0;font-size:13px;font-weight:600;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+  .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top}
+  .proj .body{padding:20px;display:flex;flex-direction:column;flex:1}
+  .proj h3{font-size:18px;margin-bottom:8px}
+  .proj p{color:var(--muted);font-size:15px;margin-bottom:12px}
+  .proj .chips{margin-bottom:16px}
+  .proj .more{margin-top:auto;font-weight:600;font-size:15px}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .list{padding:24px}
+  .list h3{font-size:18px;margin-bottom:12px}
+  .item{padding:12px 0;border-bottom:1px dashed var(--line)}
+  .item:last-child{border:0}
+  .item b{display:block}
+  .item span{color:var(--muted);font-size:14px}
+  .pending{display:inline-block;margin-left:6px;background:#fff6db;color:#8a6500;border:1px solid #f3dc8e;font-size:11.5px;padding:1px 8px;border-radius:999px;font-weight:600;vertical-align:middle}
+
+  .contact{background:var(--dark);color:#fff;border-radius:20px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;margin-bottom:60px}
+  .contact h2{font-size:30px;letter-spacing:-.5px;margin-bottom:10px}
+  .contact p{color:#c7d4f5}
+  .cl a{display:flex;align-items:center;gap:12px;color:#fff;padding:12px 16px;border:1px solid rgba(255,255,255,.15);border-radius:10px;margin-bottom:10px;font-weight:500}
+  .cl a:hover{background:rgba(255,255,255,.07)}
+  footer{text-align:center;color:var(--muted);font-size:14px;padding:0 0 34px}
+
+  @media (max-width:900px){
+    .hero .wrap,.about,.two,.contact,.exp{grid-template-columns:1fr}
+    .photo{order:-1}.photo img{width:190px;height:190px}
+    .hero h1{font-size:36px}
+    .skills,.projects{grid-template-columns:1fr 1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .links{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;flex-direction:column;padding:16px;border-bottom:1px solid var(--line)}
+    .links.open{display:flex}.menu{display:block}
+  }
+  @media (max-width:600px){
+    .skills,.projects{grid-template-columns:1fr}
+    .contact{padding:28px}
+  }
+</style>
 </head>
-<body class="loading">
-<canvas id="gl" aria-hidden="true"></canvas>
-<svg id="ax" aria-hidden="true"></svg><div id="lab" aria-hidden="true"></div>
-<header><a class="name" href="#s0">Aditya Vaidya</a><nav aria-label="Main"><a href="#s1">Experience</a><a href="#s2">Skills</a><a href="#s3">Projects</a><a href="Aditya_Vaidya_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="hot" href="#s15">Contact</a></nav></header>
-<p id="unit" role="status"></p>
-<main>
-<section id="s0"><div class="pin"><div class="t">
-  <h1>Aditya Vaidya</h1>
-  <p class="role">Data analyst in Pune</p>
-  <p>I turn raw business data into clear dashboards and decisions, using SQL, Excel, Power BI and Tableau. I can join immediately.</p>
-  <p class="row"><a class="btn" href="#s3">See my projects</a><a class="btn line" href="Aditya_Vaidya_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Download resume</a></p>
-</div></div></section>
-<section id="s1"><div class="pin"><div class="t">
-  <p class="lab">Experience</p>
-  <h2>100,000&nbsp;rows in. Five&nbsp;dashboards&nbsp;out.</h2>
-  <p><b>Data Analyst Intern, AI Variant</b><br>July 2025 to April 2026</p>
-  <ul><li>Cleaned and checked more than 100,000 rows of business data with SQL and Excel</li><li>Built 5 interactive dashboards in Power BI and Tableau</li><li>Made SQL queries faster for reporting</li></ul>
-</div></div></section>
-<section id="s2"><div class="pin rt"><div class="t">
-  <p class="lab">Skills and education</p>
-  <h2>What I work with</h2>
-  <p>SQL, Advanced Excel, Power BI, Tableau, DAX and Power Query. Claude, ChatGPT and Gemini to work faster. Learning Python now.</p>
-  <dl><div><dt>B.Tech</dt><dd>GCOE Amravati, 2026. CGPA 7.1</dd></div><div><dt>Data Analytics certificate</dt><dd>Skill India Digital Hub</dd></div><div><dt>Data Analyst course</dt><dd>ExcelR, finishing now</dd></div><div><dt>Digital 101</dt><dd>NASSCOM, exam cleared, certificate awaited</dd></div></dl>
-</div></div></section>
-<section id="s3"><div class="pin"><div class="t">
-  <h2>Seven projects</h2>
-  <p>Each one starts with a question and ends with a finding. Pick one, or keep scrolling.</p>
-  <ol class="idx"><li><a href="#s4" style="--c:#40e0a8"><b>Superstore</b><span>Big discounts cause losses</span></a></li><li><a href="#s9" style="--c:#389eff"><b>Supply chain</b><span>Orders leave too late</span></a></li><li><a href="#s10" style="--c:#a88fff"><b>Kickstarter</b><span>Smaller goals win</span></a></li><li><a href="#s11" style="--c:#b8eb33"><b>Olist</b><span>Late parcels get one star</span></a></li><li><a href="#s12" style="--c:#ff3d47"><b>Zomato</b><span>1 in 5 ratings is not real</span></a></li><li><a href="#s13" style="--c:#ebf2ff"><b>Adidas</b><span>April is the biggest month</span></a></li><li><a href="#s14" style="--c:#ffc73d"><b>Superstore report</b><span>Sales, profit and quantity</span></a></li></ol>
-</div></div></section>
-<section id="s4"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 1: Superstore</b>Step 1 of 5, where do sales come from?</p>
-  <h2>New York City sells the most</h2>
-  <p>This store sells furniture, office supplies and technology. I studied 10,192 of its order lines to find where it loses money.</p>
-  <p>Each tower is a city. A taller tower means more sales, and New York City leads with $256,368.</p>
-  <div class="seg" role="group" aria-label="Colour the map by"><button type="button" data-alt="0" aria-pressed="true">By region</button><button type="button" data-alt="1" aria-pressed="false">Show sales made at a loss</button></div>
-</div></div></section>
-<section id="s5"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 1: Superstore</b>Step 2 of 5, are sales growing?</p>
-  <h2>Sales look healthy</h2>
-  <p>Each bar is one month. Sales grew 58% in the last two years, and November is the strongest month.</p>
-  <p>So sales are not the problem. Next, I checked profit.</p>
-</div></div></section>
-<section id="s6"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 1: Superstore</b>Step 3 of 5, which products lose money?</p>
-  <h2>Three products lose money</h2>
-  <p>Green is profit and red is loss. Tables, bookcases and supplies lose more than they make.</p>
-  <p>Tables lose <b class="r">$17,753</b>, even with $208,000 in sales.</p>
-</div></div></section>
-<section id="s7"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 1: Superstore</b>Step 4 of 5, why do they lose money?</p>
-  <h2>The discount is the reason</h2>
-  <p>Each speck is one order line. The further right it sits, the bigger its discount. Red ones lost money.</p>
-  <p>When the discount went above 20%, <b class="r">97%</b> of order lines lost money.</p>
-</div></div></section>
-<section id="s8"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 1: Superstore</b>Step 5 of 5, what should the store do?</p>
-  <h2>My advice: cap discounts at 20%</h2>
-  <p class="hintp">Move the slider and watch the profit change.</p>
-  <div class="cap"><label for="cap">Highest discount allowed <output id="capv">20%</output></label><input id="cap" type="range" min="0" max="9" step="1" value="3">
-  <p class="big" id="left">$428,282</p><p id="say" aria-live="polite">profit from the order lines that stay, against $292,273 from all of them.</p></div>
-  <p class="fine">Some of those sales may not have happened without the discount, so I would test the cap in one region first.</p>
-  <p class="row"><button class="btn" type="button" data-shot="superstore">See dashboard</button><a class="btn line" href="https://github.com/adityavaidya-data/superstore-sales-tableau" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s9" class="two"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 2: Supply chain</b>SQL, Power BI, Tableau, Excel</p>
-  <h2>Same-day delivery is late 7 times out of 8</h2>
-  <div class="sw"><div class="va"><p>Each streak is one of 12,000 orders on its way to a customer. Blue ones came on time. Orange ones came late.</p></div><div class="vb"><p>The delay starts in the warehouse. After 8 days or more there, only <b>12%</b> of orders came on time.</p><p>My advice: ship within 3 days. That would lift on-time delivery from 66% to 88%.</p></div></div>
-  <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">All orders</button><button type="button" data-go="1" aria-pressed="false">Why they are late</button></div>
-  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/supply-chain-analytics/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://public.tableau.com/views/Supply_chain_dashboard_17986557245530/Supplychaindashboard" target="_blank" rel="noopener">Tableau</a><a class="btn line" href="https://github.com/adityavaidya-data/supply-chain-analytics" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s10" class="two"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 3: Kickstarter</b>SQL, Power BI, Tableau, Excel</p>
-  <h2>Only 38% of Kickstarter campaigns get funded</h2>
-  <div class="sw"><div class="va"><p>I studied 365,892 campaigns. The top of the tree is the 140,313 that got their money. The roots are the ones that did not.</p></div><div class="vb"><p>Smaller goals win. Under $1,000, <b>55%</b> were funded. At $50,000 or more, only <b>13%</b>.</p><p>My advice: ask for what you need, not more.</p></div></div>
-  <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">All campaigns</button><button type="button" data-go="1" aria-pressed="false">By goal size</button></div>
-  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://public.tableau.com/views/KickstarterDashboard_17986557423090/Kickstarterdashboard" target="_blank" rel="noopener">Tableau</a><a class="btn line" href="https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s11" class="two"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 4: Olist online shop</b>SQL, Power BI, Tableau, Excel</p>
-  <h2>Over half of late parcels get one star</h2>
-  <div class="sw"><div class="va"><p>Every dot is one real order in Brazil, 99,441 in all. Most came on time. The red ones came late.</p></div><div class="vb"><p>When a parcel was late, <b class="r">54%</b> of customers gave one star. When it was on time, only 7% did.</p><p>My advice: protect the promised date, most of all in busy months.</p></div></div>
-  <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">Map of orders</button><button type="button" data-go="1" aria-pressed="false">What customers said</button></div>
-  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/olist-ecommerce-analysis/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://public.tableau.com/views/Olist_dashboard_17986557327250/Olistdashboard" target="_blank" rel="noopener">Tableau</a><a class="btn line" href="https://github.com/adityavaidya-data/olist-ecommerce-analysis" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s12" class="two"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 5: Zomato</b>SQL, Power BI, Tableau, Excel</p>
-  <h2>1 in 5 Zomato ratings is not a real rating</h2>
-  <div class="sw"><div class="va"><p>These are 9,551 restaurants, lined up by rating. The tall red wall is 2,148 places showing 1.0, but each had 3 votes or fewer.</p></div><div class="vb"><p>Without those, the average rating moves from <b>2.9</b> to <b>3.4</b>.</p><p>My advice: show these restaurants as “New”, not as 1.0.</p></div></div>
-  <div class="seg" role="group" aria-label="Choose a view"><button type="button" data-go="0" aria-pressed="true">All ratings</button><button type="button" data-go="1" aria-pressed="false">Without the empty ones</button></div>
-  <p class="row"><a class="btn" href="https://adityavaidya-data.github.io/zomato-restaurant-analytics/" target="_blank" rel="noopener">Open project</a><a class="btn line" href="https://public.tableau.com/views/Zomato_dashboard1/Zomatodashboard" target="_blank" rel="noopener">Tableau</a><a class="btn line" href="https://github.com/adityavaidya-data/zomato-restaurant-analytics" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s13"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 6: Adidas</b>Power BI, DAX, Power Query</p>
-  <h2>Adidas sales, as a lotus</h2>
-  <p>Twelve petals for twelve months. A bigger petal is a bigger month, and April is the biggest, with 24.6M of the 182M in total sales.</p>
-  <p class="row"><button class="btn" type="button" data-shot="adidas">See dashboard</button><a class="btn line" href="https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s14"><div class="pin"><div class="t">
-  <p class="lab"><b>Project 7: Superstore report</b>Power BI, DAX</p>
-  <h2>Three pages, one for each question</h2>
-  <p>The same store as Project 1, built as a Power BI report. One page for sales, one for profit and one for quantity, with maps and filters.</p>
-  <p class="row"><a class="btn" href="https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-<section id="s15"><div class="pin end"><div class="t">
-  <h2>Let's work together</h2>
-  <p>I can join now, in Pune, Mumbai or Bangalore.</p>
-  <p class="row"><a class="btn" href="mailto:adityavaidya235@gmail.com?subject=Data%20analyst%20role">Email me</a><a class="btn line" href="Aditya_Vaidya_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Download resume</a></p>
-  <p class="reach"><a href="tel:+919623738601">+91 96237 38601</a><a href="https://www.linkedin.com/in/aaditya1305" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/adityavaidya-data" target="_blank" rel="noopener">GitHub</a></p>
-</div></div></section>
-</main>
-<dialog id="shot" aria-label="Dashboard"><img alt=""><button type="button">Close</button></dialog>
-<script src="lenis.min.js"></script><script type="module" src="app.js"></script>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Aditya<span>.</span>Vaidya</a>
+      <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+      <div class="links" onclick="this.classList.remove('open')">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="Aditya_Vaidya_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag">Open to Data Analyst roles &middot; Immediate joiner</span>
+      <h1>Hi, I'm Aditya Vaidya</h1>
+      <h2>Data Analyst &middot; SQL &middot; Power BI &middot; Tableau &middot; Excel &middot; Python</h2>
+      <p>I turn raw business data into clear dashboards and decisions. I've analysed 100K+ rows of business data and built interactive KPI dashboards that track performance at a glance.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#projects">View my projects</a>
+        <a class="btn btn-ghost" href="Aditya_Vaidya_Data_Analyst_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+    </div>
+    <div class="photo"><img src="profile.jpg" alt="Aditya Vaidya"></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>100K+</b><span>rows of data analysed</span></div>
+    <div class="stat"><b>5</b><span>KPI dashboards built at internship</span></div>
+    <div class="stat"><b>7</b><span>end-to-end analytics projects</span></div>
+    <div class="stat"><b>Pune</b><span>open to roles across India</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">About me</div>
+    <div class="title">Data analyst who likes a clean dashboard</div>
+    <div class="about">
+      <div class="card">
+        <p>I'm a Data Analyst with hands-on internship experience in SQL (MySQL), Power BI, Tableau, Advanced Excel and Python. As a Data Analyst Intern at <b>AI Variant</b>, I cleaned and analysed 100K+ rows of business data, wrote SQL queries for reporting, and built 5 interactive KPI dashboards.</p>
+        <p>I'm comfortable across the whole workflow: data cleaning, exploratory data analysis, DAX and Power Query, data modeling and turning findings into visual stories that business teams can act on. I also use Generative AI and prompt engineering to work faster.</p>
+        <p>I'm a data analyst trained at ExcelR and a 2026 B.Tech graduate, based in Pune and ready to join immediately.</p>
+      </div>
+      <div class="card" style="padding:22px 28px">
+        <ul class="facts">
+          <li><span>Role</span><b>Data Analyst</b></li>
+          <li><span>Location</span><b>Pune, Maharashtra</b></li>
+          <li><span>Availability</span><b>Immediate</b></li>
+          <li><span>Open to</span><b>Pune &middot; All India &middot; Remote</b></li>
+          <li><span>Languages</span><b>English, Hindi, Marathi</b></li>
+          <li><span>Email</span><b><a href="mailto:adityavaidya235@gmail.com">adityavaidya235@gmail.com</a></b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Toolkit</div>
+    <div class="title">Skills</div>
+    <div class="skills">
+      <div class="card skill"><h3><span class="ico">🗄️</span>SQL &amp; Databases</h3><div class="chips"><span class="chip">SQL</span><span class="chip">MySQL</span><span class="chip">Joins</span><span class="chip">Subqueries</span><span class="chip">Aggregations</span><span class="chip">CTEs</span><span class="chip">Window functions</span></div></div>
+      <div class="card skill"><h3><span class="ico">📊</span>Business Intelligence</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Data modeling</span><span class="chip">Tableau</span><span class="chip">KPI reporting</span></div></div>
+      <div class="card skill"><h3><span class="ico">📗</span>Excel</h3><div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Pivot Tables</span><span class="chip">VLOOKUP / XLOOKUP</span><span class="chip">Conditional formatting</span><span class="chip">Charts</span></div></div>
+      <div class="card skill"><h3><span class="ico">🐍</span>Python &amp; Statistics</h3><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">Descriptive statistics</span></div></div>
+      <div class="card skill"><h3><span class="ico">🔍</span>Analysis</h3><div class="chips"><span class="chip">Data cleaning</span><span class="chip">Data validation</span><span class="chip">EDA</span><span class="chip">Trend analysis</span><span class="chip">Data storytelling</span></div></div>
+      <div class="card skill"><h3><span class="ico">✨</span>Generative AI</h3><div class="chips"><span class="chip">ChatGPT</span><span class="chip">Prompt engineering</span><span class="chip">AI-assisted analysis</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <div class="title">Where I've worked</div>
+    <div class="card exp">
+      <div class="when"><b>Jul 2025 &ndash; Apr 2026</b>Internship &middot; Bengaluru</div>
+      <div>
+        <h3>Data Analyst Intern</h3>
+        <div class="org">AI Variant</div>
+        <ul class="ticks">
+          <li>Analysed and transformed 100K+ rows of business data using SQL and Advanced Excel to uncover trends and support business decisions.</li>
+          <li>Built 5 interactive Power BI and Tableau dashboards to monitor KPIs and business performance.</li>
+          <li>Wrote and optimized SQL queries for data extraction, filtering, analysis and reporting.</li>
+          <li>Cleaned and validated raw data to improve reporting accuracy, and turned findings into clear business reports.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <div class="title">Projects</div>
+    <div class="projects">
+      <div class="card proj">
+        <div class="shot">Project preview<img src="supply-chain.jpg" alt="12,000 orders flying around a globe" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Supply Chain Analysis</h3>
+          <p>12,000 orders across 20 warehouses. Same-day delivery was on time only 12.5% of the time, against 83% for sea freight, because orders sat in the warehouse for 5 days. A 3-day limit would lift on-time delivery from 66% to 88%.</p>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div>
+          <a class="more" href="https://adityavaidya-data.github.io/supply-chain-analytics/" target="_blank" rel="noopener">Open the interactive story &rarr;</a>
+          <a class="more" style="margin-top:8px" href="https://github.com/adityavaidya-data/supply-chain-analytics" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Project preview<img src="olist.jpg" alt="99,441 Olist orders drawn as a map of Brazil" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Olist E-Commerce Analysis</h3>
+          <p>99,441 Brazilian online orders. Just 7% arrived late, but 54% of those got a one-star review, against 7% of on-time orders. Customers in the north waited almost three times longer than those in São Paulo.</p>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div>
+          <a class="more" href="https://adityavaidya-data.github.io/olist-ecommerce-analysis/" target="_blank" rel="noopener">Open the interactive story &rarr;</a>
+          <a class="more" style="margin-top:8px" href="https://github.com/adityavaidya-data/olist-ecommerce-analysis" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Project preview<img src="kickstarter.jpg" alt="365,892 Kickstarter campaigns drawn as points of light" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Kickstarter Crowdfunding Analysis</h3>
+          <p>365,892 campaigns, of which only 38% were funded. Goals under $1K succeeded 55% of the time, against 13% at $50K and over, and the top 1% of campaigns raised 47% of all the money.</p>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div>
+          <a class="more" href="https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/" target="_blank" rel="noopener">Open the interactive story &rarr;</a>
+          <a class="more" style="margin-top:8px" href="https://github.com/adityavaidya-data/kickstarter-crowdfunding-analysis" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Project preview<img src="zomato.jpg" alt="Restaurants around Delhi, with the unrated ones in red" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Zomato Restaurant Analysis</h3>
+          <p>9,551 restaurants in 15 countries. 2,148 of them show a 1.0 rating only because hardly anyone had voted. Without those, the average rating is 3.4 instead of 2.9.</p>
+          <div class="chips"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div>
+          <a class="more" href="https://adityavaidya-data.github.io/zomato-restaurant-analytics/" target="_blank" rel="noopener">Open the interactive story &rarr;</a>
+          <a class="more" style="margin-top:8px" href="https://github.com/adityavaidya-data/zomato-restaurant-analytics" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Dashboard preview<img src="adidas.jpg" alt="Adidas Sales Analysis Power BI dashboard" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Adidas Sales Analysis</h3>
+          <p>Power BI dashboard on 182M in sales: April was the peak month (24.6M), the West region drove 42% of sales and Men's Street Footwear was the top product. Filters by month, channel and year.</p>
+          <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div>
+          <a class="more" href="https://github.com/adityavaidya-data/adidas-sales-analysis-powerbi" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Dashboard preview<img src="superstore.jpg" alt="Superstore Sales Trend Tableau dashboard" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Superstore Sales Trend Analysis</h3>
+          <p>Tableau dashboard on 2.3M in sales: Technology led all categories, Phones and Chairs were the top sub-categories and Consumers made up 51% of sales. Includes measure switching and a Top-N filter.</p>
+          <div class="chips"><span class="chip">Tableau</span><span class="chip">Parameters</span><span class="chip">Excel</span></div>
+          <a class="more" href="https://github.com/adityavaidya-data/superstore-sales-tableau" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+      <div class="card proj">
+        <div class="shot">Report preview<img src="superstore-powerbi.jpg" alt="Superstore Sales, Profit and Quantity Power BI report" onerror="this.remove()"></div>
+        <div class="body">
+          <h3>Superstore Sales, Profit &amp; Quantity Report</h3>
+          <p>Multi-page Power BI report with separate Sales, Profit and Quantity pages, an index with page navigation, state maps, sub-category funnels, top-customer tables and drill-through.</p>
+          <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Drill-through</span><span class="chip">Maps</span></div>
+          <a class="more" href="https://github.com/adityavaidya-data/superstore-sales-profit-report-powerbi" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="eyebrow">Credentials</div>
+    <div class="title">Education &amp; certifications</div>
+    <div class="two">
+      <div class="card list">
+        <h3>Education</h3>
+        <div class="item"><b>B.Tech, Electronics and Telecommunication Engineering</b><span>Government College of Engineering, Amravati &middot; 2023 &ndash; 2026 &middot; CGPA 7.1</span></div>
+        <div class="item"><b>Diploma, Electronics and Telecommunication</b><span>Government Polytechnic, Yavatmal &middot; 2020 &ndash; 2023 &middot; 86.53%</span></div>
+        <div class="item"><b>SSC (10th)</b><span>J. C. High School and Junior College, Karanja (Lad) &middot; 2020 &middot; 81.60%</span></div>
+      </div>
+      <div class="card list">
+        <h3>Certifications</h3>
+        <div class="item"><b>Data Analyst Course <span class="pending">Certificate awaited</span></b><span>ExcelR</span></div>
+        <div class="item"><b>Data Analytics</b><span>Skill India Digital Hub (SIDH)</span></div>
+        <div class="item"><b>Digital 101 <span class="pending">Certificate awaited</span></b><span>NASSCOM FutureSkills Prime</span></div>
+        <div class="item"><b>Data Analyst Internship Certificate</b><span>AI Variant</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Let's work together</h2>
+        <p>I'm looking for Data Analyst roles in Pune or anywhere in India, and I can join immediately. The quickest way to reach me is email or phone.</p>
+      </div>
+      <div class="cl">
+        <a href="mailto:adityavaidya235@gmail.com">✉️ adityavaidya235@gmail.com</a>
+        <a href="tel:+919623738601">📞 +91 96237 38601</a>
+        <a href="https://www.linkedin.com/in/aaditya1305" target="_blank" rel="noopener">💼 linkedin.com/in/aaditya1305</a>
+        <a href="https://github.com/adityavaidya-data" target="_blank" rel="noopener">💻 github.com/adityavaidya-data</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>&copy; 2026 Aditya Gangadhar Vaidya &middot; Data Analyst &middot; Pune</footer>
+
 </body>
 </html>
